@@ -1,0 +1,45 @@
+ul.ul_kyosan_1 li {
+  float: left;
+  width: 50%;
+  text-align: center;
+}
+.fryer-item {
+  margin: 1.6rem auto;
+}
+.text-left {
+  text-align: left !important;
+}
+.h2-title {
+  margin-bottom: 2rem;
+}
+.letter-image{
+    max-width: 70%;
+    margin: 0 auto;
+}
+.human-image{
+    max-width: 240px;
+    margin: 0 auto;
+}
+.human-image img{
+    max-width: 100%;
+}
+@media (max-width: 768px) {
+  ul.ul_kyosan_1 {
+    flex-direction: column;
+  }
+  ul.ul_kyosan_1 li {
+    width: 100%;
+    float: none;
+  }
+  .uk-padding {
+    padding: 0;
+  }
+  .letter-image{
+        max-width: 100%;
+        margin: 0 auto;
+    }
+  .human-image{
+    max-width: 100px;
+    margin: 0 auto;
+}
+}
